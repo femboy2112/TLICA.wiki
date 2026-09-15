@@ -1,1 +1,153 @@
-Welcome to the TLICA wiki!
+# TLICA Wiki
+
+A plain-language companion to **The Two-Layer Identity-Correlation Architecture**.
+
+The [main README](https://github.com/femboy2112/TLICA/blob/main/README.md) gives the whole theory in one pass. This wiki breaks it
+into one page per concept — each readable on its own, each cross-linked, each pointing
+back to the frozen foundation (Files 0–5) where the formal version lives. It also has a
+page for every **application paper**, so you can follow the theory from its first
+principles all the way out to time, emotion, free will, and beyond.
+
+If you're new, the [main README](https://github.com/femboy2112/TLICA/blob/main/README.md) is the place to start. Come here when you
+want to go deeper on a single idea, or to read about one of the application papers. Each
+page stands alone, so you can land anywhere and follow the links outward — but the order
+below is the gentle slope: it walks from the puzzle that started everything, through the
+small set of tools the theory uses, up to the things those tools turn out to explain.
+
+> TLICA is one person's 20-year attempt to write the handbook for being a conscious being
+> that nobody is handed at birth — developed first-hand, then formalized. That origin is
+> worth keeping in mind: the abstractions are load-bearing because they were *lived* first.
+> (See the author's note at the top of the [main README](https://github.com/femboy2112/TLICA/blob/main/README.md).)
+
+---
+
+## Part 1 — The core theory
+
+**Start here** — the motivating puzzle and the two foundational moves the rest is built on.
+- [The Problem It Starts From](the-problem) — the dissociation cases that motivate everything: experiences where something is vividly present yet feels like it isn't *yours*, which is exactly what a one-dimensional picture of the self can't describe
+- [The Two Layers](two-layers) — intrinsic vs. asymptotic, and why the split matters: the difference between what you simply *are* and what you keep reaching toward but never finish becoming
+- [The Cogito](the-cogito) — the one thing taken for granted, and where it sits: "I am I," the single self-evident starting point everything else is allowed to lean on
+
+**The core apparatus** — the actual instruments. Almost everything later is these few tools, reused.
+- [The Three Coordinates](three-coordinates) — contact (**κ** — *how strongly something is in touch with you right now*), truth-indistinguishability (**φ** — *how undeniably real it seems, how impossible to doubt*), and identity-correlation (**ρ** — *how much of who-you-are is bound up in it*)
+- [The Identity-Correlation Profile](identity-correlation-profile) — the theory's primary object: take every content of your experience, score it on those three coordinates, and the whole pattern *is* you, mapped
+
+> **In plain terms —** the three coordinates are just three different questions you can ask about anything in your experience — *Is it here? Is it real? Is it me?* — and the theory's big claim is that these come apart, so they each deserve their own dial. The profile is what you get when you read all three dials for everything at once.
+
+**How a self is built** — none of this is handed to you; it accrues. These pages are the assembly story.
+- [Access to Intrinsic Structure](access-to-intrinsic-structure) — verification tools and the developmental escalator: the means by which you check what's real, and how each rung you climb makes the next one reachable
+- [Modes of Development](modes-of-development) — how the lived self emerges (the A, C, B routes): the distinct paths a self can take as it forms
+- [Substrate, Focus & Imprinting](substrate-focus-and-imprinting) — capacity, pathways, and osmotic patterning: what you have to work with, where your attention runs, and how repeated exposure quietly leaves its shape on you the way water seeps into stone
+- [The Self in Motion](the-self-in-motion) — the profile's *equation of motion*: you read yourself only as a difference from where you sit, that baseline chases a field that never stops moving (so a living self never comes to rest at a fixed point, though it settles into a bounded orbit), and the reflexive push against the current turns out to be you re-writing your own ρ — with felt salience, slack, and what death actually is along the way
+
+**What it accounts for** — the payoff: ordinary and extraordinary facts that fall out of the apparatus.
+- [The Two Prerogatives](the-two-prerogatives) — consistency, and continued existence: the two things a self is built to protect — staying coherent, and staying *here*
+- [Profile-Shape Disturbances](profile-shape-disturbances) — dissociation and "mental illness" as shape, not magnitude: distress reframed as the *form* your profile takes, not how much of something you have
+- [Other Minds](other-minds) — perspectival realism without solipsism: how other people can be fully real to you without your having to escape your own point of view to prove it
+
+**Boundaries** — the honest edges: what the theory will and won't say.
+- [Predictions & Exclusions](predictions-and-exclusions) — what it claims and, just as importantly, what it deliberately leaves out
+- [Translations](translations) — how it maps onto (and clashes with) other frameworks, so you can locate it next to ideas you already know
+
+**Reference**
+- [Glossary](glossary) — every term and symbol (κ, φ, ρ, and the rest) in one place, for when a page assumes one you haven't met yet
+
+---
+
+## Part 2 — The application papers
+
+The foundation is built to be *applied*. Each paper takes the same frozen apparatus and
+turns it on a specific corner of human experience, holding to one discipline: the
+phenomenon should **fall out of what's already there**, with no new architectural
+commitments. Start with the overview, then dive into any paper.
+
+> **In plain terms —** the rule the papers play by is "no new gadgets." If the theory is any good, big features of being human — time, feeling, choice — should emerge from the tools already on the table, not from something quietly bolted on to make the answer come out right.
+
+- [**Applications — overview**](applications) — the program, the method, and how the papers relate
+- [Temporal Phenomenology](app-temporal-phenomenology) — subjective time, the "now," past vs. future *(complete)*
+- [Differentiated Affect](app-differentiated-affect) — the emotions, derived from the structure of love *(complete)*
+- [Free Will](app-free-will) — free choice as six structural conditions *(draft)*
+- [Agency Architecture](app-agency-architecture) — the full taxonomy of agency and responsibility *(draft)*
+- [Out of the Cave](app-out-of-the-cave) — Plato's cave as a theory of epistemic closure *(early draft)*
+- [The Cold Frame and Its Sources](app-referent-routing) — modeling vs. routing; empathy, psychopathy, atrocity *(draft prose)*
+- [The Self-Applied Architecture](app-self-applied-architecture) — the theory turned on one lived trajectory *(draft prose, full first draft)*
+- [The Cave's Lagrange Points](app-caves-lagrange-points) — constriction and dual-fidelity integration, a companion to *Out of the Cave* *(first draft)*
+- [This Is Water](app-this-is-water) — Wallace's essay as epistemic-to-agential transport; truth-respecting choice *(first draft)*
+- [Shared Reality, Divergent Maps](app-shared-reality-divergent-maps) — politics as contested representations; semantic interoperability and constraint-closed compromise *(first draft)*
+- [Choice as Endogenous Filter Application](app-choice-as-filter) — choosing as filter-application, not point-selection; perceptual momentum; a conservative refinement of *Free Will* / *Agency Architecture* *(first draft)*
+- [This Ontology Is Really Moreish](app-moreish-ontology) — a lived failure mode as a control architecture; three sensors that break when promoted to governors; the greedy integral and the epistemic ratchet *(first draft)*
+
+---
+
+## Part 3 — Research notes (exploratory)
+
+Past the finished application papers sits an exploratory tier of dated working notes in
+[`research/`](https://github.com/femboy2112/TLICA/tree/main/research/) — more technical than these wiki pages, author-derived, and
+typically marked **UNVERIFIED**. They are sketches with the honest labels left on, not settled
+results. The most developed has a full plain-language page here — the **grokking /
+toolkit-closure** dossier, on the application-paper track:
+
+- [**Grokking as Toolkit Closure**](grokking-toolkit-closure) — the plain-language page.
+  Reads *grokking* — a learner's delayed jump from having *memorized* a pile of cases to actually
+  *seeing the rule* behind them — through the theory's own developmental vocabulary. Its central
+  move is to separate the moment a whole understanding first becomes *possible to build* from the
+  later moment it actually *takes over*. **Conjectured**; the frozen foundation is left untouched.
+  (Sources: the [research paper](https://github.com/femboy2112/TLICA/blob/main/research/grokking_as_toolkit_closure_2026-08-29.md) and its
+  [experiment protocol](https://github.com/femboy2112/TLICA/blob/main/research/grokking_toolkit_closure_experiment_protocol_2026-08-29.md),
+  whose outcomes are **UNRUN**.)
+
+> **In plain terms —** this one reaches sideways: from the theory of *you* toward how any
+> learner, human or machine, crosses from "I've memorized a lot of examples" to "oh — I finally
+> see the pattern they were all coming from." It comes with a real experiment attached, but
+> nothing here has been run yet, and it says so.
+
+**Also in the research tier — surfaced, not yet with their own wiki pages:**
+
+- The **Actualization / recognition dossier** (2026-09-07 – 2026-09-09) — four connected
+  research-tier papers (*The Geometry of Actualization*, *Depth Without Capture*, *Inside
+  Out and Reflected*, and *A Post-Mortem of the Four Horsemen*) that grew out of one long
+  conversation and keep circling the same questions: how a person can inhabit an activity —
+  absorbed work, a passion, even routine labor — without losing themselves in it; how a
+  person's particularity survives being *modeled* by someone else; and the ethics of turning
+  people into operators of a task. All are still early first-pass drafts (**v0.1.0**), the
+  frozen **foundation is untouched**, and each carries its own *claim ledger* — a running
+  table of what the note has actually established versus what it is still only guessing at.
+- The **math-justification program** — an extension-layer effort to *earn* (not just assert)
+  the literal correspondence of TLICA's borrowed motion-words: Round 0 axioms, and a Round 1
+  that earns *reachability* and *momentum*-shape while honestly refuting their over-strong
+  headlines.
+- The **intergenerational conflict dossier** (2026-09-10) — *The Children of Our Enemies*, a
+  standalone research draft asking how a war can defeat its present enemies while producing the
+  next generation of them. It treats "understanding" and "empathy" as situated tasks that need
+  real *slack* (safety, time, access, permission to dissent) rather than a switch people can be
+  ordered to flip, and rebuilds "hearts and minds" as listening that is allowed to change the
+  mission. Research-tier, foundation untouched; its human claims are **CONJECTURED / UNVERIFIED**,
+  though one small mathematical piece — that combining two individually *settling* processes can
+  still make things blow up — is exactly proved and machine-checked.
+
+These all live on the research front page, [`research/README.md`](https://github.com/femboy2112/TLICA/blob/main/research/README.md), which
+links each paper's own package.
+
+> **In plain terms —** these threads are real and on `main`, but they're still in the more
+> technical research tier; for now they're indexed and readable from the research front page
+> rather than each having a gentle wiki page of its own.
+
+---
+
+## One-paragraph reminder
+
+Classical accounts of the self blur three things that come apart in real experience: how
+strongly something is *in contact* with you, how *undeniably real* it seems, and how much
+it is *part of who you are*. TLICA makes these three independent coordinates and builds a
+self from them — starting from one undeniable postulate ("I am I") and the claim that
+logical and mathematical structure is real in the world independent of any mind. Everything
+else about you is *acquired*. The result is a map of how deeply each content is bound into
+the network that is you, and an account of how that map forms, shifts, and can be disturbed.
+
+> **In plain terms —** the move at the heart of everything is splitting one feeling — "this is part of my experience" — into three you can rate separately: *here*, *real*, and *mine*. Pull them apart and a lot that used to look like a single mysterious thing turns out to be a pattern you can actually read.
+
+---
+
+*This wiki tracks the frozen foundation at **v5.5.0**. Where a page simplifies, it links to
+the precise treatment in [`foundation/`](https://github.com/femboy2112/TLICA/tree/main/foundation/). Application-paper pages note their
+draft status; the foundation they rest on is frozen.*
