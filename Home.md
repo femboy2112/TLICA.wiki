@@ -76,6 +76,7 @@ commitments. Start with the overview, then dive into any paper.
 - [Shared Reality, Divergent Maps](app-shared-reality-divergent-maps) — politics as contested representations; semantic interoperability and constraint-closed compromise *(first draft)*
 - [Choice as Endogenous Filter Application](app-choice-as-filter) — choosing as filter-application, not point-selection; perceptual momentum; a conservative refinement of *Free Will* / *Agency Architecture* *(first draft)*
 - [This Ontology Is Really Moreish](app-moreish-ontology) — a lived failure mode as a control architecture; three sensors that break when promoted to governors; the greedy integral and the epistemic ratchet *(first draft)*
+- [When the Map Becomes a Mandate](app-map-becomes-mandate) — a documentary/case application to Ted Kaczynski's writings: keeping explanation, practical evaluation, and moral authorization distinct; not a diagnosis or a validated causal biography *(first draft; AI-assisted, review pending)*
 
 ---
 
@@ -112,6 +113,18 @@ the **distributed institutional realization** seed, both on the application-pape
 > learner, human or machine, crosses from "I've memorized a lot of examples" to "oh — I finally
 > see the pattern they were all coming from." It comes with a real experiment attached, but
 > nothing here has been run yet, and it says so.
+
+**And a page about the method itself, not a finding:**
+
+- [**From Felt Structure to Falsifiable Model**](research-method) — the plain-language page for
+  the project's own research loop. How a *felt* pattern becomes a model that can be **wrong**:
+  find a source analogy, declare a **bridge contract** stating what maps *and what explicitly does
+  not*, formalize the surviving structure, drive it into a regime you didn't use to build it, and
+  let a predeclared probe have a clean shot — including the shot where the idea is marked
+  **Refuted**. The firewall is *analogy proposes, mathematics propagates, reality supplies
+  warrant*. It adds **nothing** to the foundation; that the loop is coherent is settled, but that
+  *using it explicitly* helps is **UNVERIFIED** and *why* the author's analogy search works is
+  **Dark**. (Source: the [research dossier](https://github.com/femboy2112/TLICA/blob/main/research/phenomenology_analogy_model_probe_loop_2026-09-15/README.md).)
 
 **Also in the research tier — surfaced, not yet with their own wiki pages:**
 

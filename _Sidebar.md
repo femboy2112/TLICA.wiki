@@ -35,8 +35,10 @@
 - [Shared Reality, Divergent Maps](app-shared-reality-divergent-maps)
 - [Choice as Endogenous Filter Application](app-choice-as-filter)
 - [This Ontology Is Really Moreish](app-moreish-ontology)
+- [When the Map Becomes a Mandate](app-map-becomes-mandate)
 
 **Part 3 — Research notes (exploratory)**
 
 - [Grokking as Toolkit Closure](grokking-toolkit-closure)
 - [Distributed Institutional Realization](distributed-institutional-realization)
+- [From Felt Structure to Falsifiable Model](research-method)
