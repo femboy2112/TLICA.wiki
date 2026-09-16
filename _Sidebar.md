@@ -39,3 +39,4 @@
 **Part 3 — Research notes (exploratory)**
 
 - [Grokking as Toolkit Closure](grokking-toolkit-closure)
+- [Distributed Institutional Realization](distributed-institutional-realization)
