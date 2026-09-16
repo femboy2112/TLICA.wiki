@@ -41,4 +41,5 @@
 
 - [Grokking as Toolkit Closure](grokking-toolkit-closure)
 - [Distributed Institutional Realization](distributed-institutional-realization)
+- [The Quiet Quitting Manifesto](quiet-quitting-manifesto)
 - [From Felt Structure to Falsifiable Model](research-method)
