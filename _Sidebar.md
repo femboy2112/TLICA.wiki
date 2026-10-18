@@ -37,6 +37,7 @@
 - [This Ontology Is Really Moreish](app-moreish-ontology)
 - [When the Map Becomes a Mandate](app-map-becomes-mandate)
 - [The Anarchist's Cookbook for Operating a Mind](app-anarchists-cookbook)
+- [Stickman Affective Dynamics](app-stickman-affective-dynamics)
 
 **Part 3 — Research notes (exploratory)**
 
@@ -44,3 +45,17 @@
 - [Distributed Institutional Realization](distributed-institutional-realization)
 - [The Quiet Quitting Manifesto](quiet-quitting-manifesto)
 - [From Felt Structure to Falsifiable Model](research-method)
+- [Specific Coherent Agency](specific-coherent-agency)
+- [Manhattan and Syndrome](manhattan-syndrome-archetypes)
+- [Cultural Interoperability and the Realness Probe](cultural-interoperability)
+- [Semantic Wake Drag](semantic-wake-drag)
+- [Authority-Compatible Frame Dynamics](authority-compatible-frames)
+- [Semantic Optics](semantic-optics)
+- [Cinema as Self-Coupled Meaning-Space](cinema-self-coupled-meaning)
+- [Recursive Epistemic Ratchet](recursive-epistemic-ratchet)
+- [Affective Epistemic Compression](affective-epistemic-compression)
+- [TLICA–EPIC](tlica-epic)
+- [Boundary-Transport Authority and Low Slack](adultclub-ontological-boundary)
+- [Vernacular Dynamics](vernacular-dynamics)
+- [Salience, Frame Transport, and Lossy Provenance](salience-frame-provenance)
+- [The Geometry of Actualization](geometry-of-actualization)
