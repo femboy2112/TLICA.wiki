@@ -36,6 +36,7 @@
 - [Choice as Endogenous Filter Application](app-choice-as-filter)
 - [This Ontology Is Really Moreish](app-moreish-ontology)
 - [When the Map Becomes a Mandate](app-map-becomes-mandate)
+- [The Anarchist's Cookbook for Operating a Mind](app-anarchists-cookbook)
 
 **Part 3 — Research notes (exploratory)**
 
