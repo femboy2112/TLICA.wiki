@@ -78,6 +78,7 @@ commitments. Start with the overview, then dive into any paper.
 - [This Ontology Is Really Moreish](app-moreish-ontology) — a lived failure mode as a control architecture; three sensors that break when promoted to governors; the greedy integral and the epistemic ratchet *(first final draft, v0.2.9)*
 - [When the Map Becomes a Mandate](app-map-becomes-mandate) — a documentary/case application to Ted Kaczynski's writings: keeping explanation, practical evaluation, and moral authorization distinct; not a diagnosis or a validated causal biography *(first draft; AI-assisted, review pending)*
 - [The Anarchist's Cookbook for Operating a Mind](app-anarchists-cookbook) — the apparatus as a practical operator's manual: six working layers, five articles of cognitive independence, fourteen recipes, and a pocket debugger; the most accessible application, in the author's full voice; practical hypotheses, not clinical treatment *(field manual, complete, v1.0)*
+- [**KIN-1-11 — The Egalitarian Spiritual Soldier**](kin-1-11) — nonviolent, decentralized ethics for autonomous people acting together: eleven articles, a conflict SITREP, Iroh-style leadership, anti-capture safeguards, and a pocket card *(numbered doctrine edition v0.2.0; v0.1 preserved; author review pending)*
 - [Stickman Affective Dynamics](app-stickman-affective-dynamics) — substrate-level affective dynamics *before* reflective agency, offered as a candidate for the open "common sense" problem; an overdamped null vs. a non-privileged second-order reading, with a 7/7 toy witness *(first draft, v0.1.0; main thesis UNVERIFIED)*
 
 ---
@@ -160,6 +161,8 @@ honest labels on and links its source package:
 - [Vernacular Dynamics](vernacular-dynamics) — "The Mathematics of the Sauce": "vibe", "cope", and "lost in the sauce" as context-indexed senses, with world/content/utterance typing that stops a slang label from masquerading as proof of someone's inner state. **UNVERIFIED.**
 - [Salience, Frame Transport, and Lossy Provenance](salience-frame-provenance) — context-dependent *access* to capacities you already have; event-state vs. interpretive-frame updates; information lost from reasoning history; and self-resonant coherence vs. reality-coupled correction. **UNVERIFIED.**
 - [The Geometry of Actualization](geometry-of-actualization) — a connected trio on inhabiting an activity without losing yourself, a person's particularity surviving being *modeled*, and the ethics of turning people into operators of a task. "Geometry" means relational organization, not literal differential geometry. *v0.1.0 ·* **UNVERIFIED.**
+- [One Ring, Thousand Dominoes](one-ring-thousand-dominoes) — keeping *one* ethic with context-dependent implementations but not context-dependent worth, and why transporting it through hostile social couplings is a *dynamics* problem; distributed responsibility without infinite guilt. Ten linked arguments, **not** ten facts; the dignity principle is a proposal to stress-test, not a derivation. **CONJECTURED / UNVERIFIED.**
+- [TLICA–HIGGS](tlica-higgs) — why the same idea feels weightless in one room and crushing in the next: a Higgs-*inspired* hypothesis that some felt resistance is *induced by coupling* to a slow background, not intrinsic to the idea. "Mass" is an operational restoring term; **no** physical Higgs, quantum field, or boson in the brain, and the model is licensed to fail. **CONJECTURED / UNVERIFIED.**
 
 **Also in the research tier — surfaced, not yet with their own wiki pages:**
 
@@ -199,6 +202,6 @@ the network that is you, and an account of how that map forms, shifts, and can b
 
 ---
 
-*This wiki tracks the frozen foundation at **v5.5.0**. Where a page simplifies, it links to
+*This wiki tracks the frozen foundation at **v5.5.2**. Where a page simplifies, it links to
 the precise treatment in [`foundation/`](https://github.com/femboy2112/TLICA/tree/main/foundation/). Application-paper pages note their
 draft status; the foundation they rest on is frozen.*

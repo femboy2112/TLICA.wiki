@@ -37,6 +37,7 @@
 - [This Ontology Is Really Moreish](app-moreish-ontology)
 - [When the Map Becomes a Mandate](app-map-becomes-mandate)
 - [The Anarchist's Cookbook for Operating a Mind](app-anarchists-cookbook)
+- [KIN-1-11 — The Egalitarian Spiritual Soldier](kin-1-11)
 - [Stickman Affective Dynamics](app-stickman-affective-dynamics)
 
 **Part 3 — Research notes (exploratory)**
@@ -59,3 +60,5 @@
 - [Vernacular Dynamics](vernacular-dynamics)
 - [Salience, Frame Transport, and Lossy Provenance](salience-frame-provenance)
 - [The Geometry of Actualization](geometry-of-actualization)
+- [One Ring, Thousand Dominoes](one-ring-thousand-dominoes)
+- [TLICA–HIGGS](tlica-higgs)
